@@ -1,3 +1,3 @@
 Navigation
 * [Main page](https://github.com/tproffen/DiffuseCode/wiki)
-* [Manuals]
+* [Manuals](https://github.com/tproffen/DiffuseCode/wiki/Manuals)
