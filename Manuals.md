@@ -3,11 +3,11 @@
 PDF Versions of the manual are available as listed below:
 
 * [DISCUS_SUITE](https://github.com/tproffen/DiffuseCode/tree/master/Manual/suite_man.pdf)
-* [DISCUS](https://github.com/tproffen/DiffuseCode/tree/master/Manual/dis_man.pdf)
-* [KUPLOT](https://github.com/tproffen/DiffuseCode/tree/master/Manual/kupl_man.pdf)
-* [DIFFEV](https://github.com/tproffen/DiffuseCode/tree/master/Manual/dev_man.pdf)
-* [MIXSCAT](https://github.com/tproffen/DiffuseCode/tree/master/Manual/mix_man.pdf)
-* [Common Guide](https://github.com/tproffen/DiffuseCode/tree/master/Manual/pack_man.pdf)
+* [DISCUS](https://github.com/tproffen/DiffuseCode/tree/master/Manual/discus_man.pdf)
+* [KUPLOT](https://github.com/tproffen/DiffuseCode/tree/master/Manual/kuplot_man.pdf)
+* [DIFFEV](https://github.com/tproffen/DiffuseCode/tree/master/Manual/diffev_man.pdf)
+* [MIXSCAT](https://github.com/tproffen/DiffuseCode/tree/master/Manual/mixscat_man.pdf)
+* [Common Guide](https://github.com/tproffen/DiffuseCode/tree/master/Manual/package_man.pdf)
 
 Installation guides are:
 * [LINUX](https://github.com/tproffen/DiffuseCode/tree/master/Manual/AAA_INSTALL_DISCUS_LINUX.PDF)
