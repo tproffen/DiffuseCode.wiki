@@ -11,7 +11,7 @@ PDF Versions of the manual are available as listed below:
 
 Installation guides are:
 * [LINUX](https://github.com/tproffen/DiffuseCode/tree/master/Manual/AAA_INSTALL_DISCUS_LINUX.pdf)
-* [MAC OS](https://github.com/tproffen/DiffuseCode/tree/master/Manual/AAA_INSTALL_DISCUS_MAC.pdf)
+* [MAC OS](https://github.com/tproffen/DiffuseCode/tree/master/Manual/AAA_INSTALL_DISCUS_MACOS.pdf)
 * [CYGWIN](https://github.com/tproffen/DiffuseCode/tree/master/Manual/AAA_INSTALL_DISCUS_CYGWIN.pdf)
 * Windows: A self extracting archive is distributed on the [download](https://github.com/tproffen/DiffuseCode/releases) page
 
