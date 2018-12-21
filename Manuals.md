@@ -10,11 +10,12 @@ PDF Versions of the manual are available as listed below:
 * [Common Guide](https://github.com/tproffen/DiffuseCode/tree/master/Manual/pack_man.pdf)
 
 Installation guides are:
-* [LINUX](https://github.com/tproffen/DiffuseCode/tree/master/Manual/AAA_INSTALL_DISCUS.PDF)
+* [LINUX](https://github.com/tproffen/DiffuseCode/tree/master/Manual/AAA_INSTALL_DISCUS_LINUX.PDF)
+* [MAC OS](https://github.com/tproffen/DiffuseCode/tree/master/Manual/AAA_INSTALL_DISCUS_MAC.PDF)
 * [CYGWIN](https://github.com/tproffen/DiffuseCode/tree/master/Manual/AAA_INSTALL_DISCUS_CYGWIN.PDF)
 * Windows: A self extracting archive is distributed on the [download](https://github.com/tproffen/DiffuseCode/releases) page
 
 Documentation is also available within the distributions:
- 
+* While running the programs enter the command 'manual' within a section to access the respective manual
 * Linux and MAC version: The manuals are part of the source code distribution. You will find them in DiffuseCode/Manual
 * Windows version: The Windows version is installed by default into the folder "C:\Programs [x86]\Discus". Within this folder PDF versions of the Manual are located in folder "docs". Use any PDF reader to enjoy the content.
